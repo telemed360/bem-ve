@@ -20,8 +20,8 @@ export const site = {
   whatsapp: "",
   whatsappLabel: "",
 
-  /** ⚠️ CONFIRMAR: consultório virtual (plataforma de teleconsulta), botão do menu. Vazio = botão escondido. */
-  clinicUrl: "",
+  /** Consultório virtual (plataforma de teleconsulta), botão do menu. Vazio = botão sem link. */
+  clinicUrl: "https://clinica.bemvetelemedicina.com.br/",
 
   /** ⚠️ PENDENTE: endereço que aparece no rodapé. */
   address: "",
