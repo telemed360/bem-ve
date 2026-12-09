@@ -13,12 +13,12 @@ export const site = {
 
   /* Campos vazios ficam escondidos no site até serem preenchidos. */
 
-  /** ⚠️ PENDENTE: e-mail de contato. */
-  email: "",
+  /** E-mail de contato. */
+  email: "contato@bemvetelemedicina.com.br",
 
-  /** ⚠️ PENDENTE: WhatsApp de atendimento. Formato internacional, só dígitos (ex.: "5518999999999"). */
-  whatsapp: "",
-  whatsappLabel: "",
+  /** WhatsApp de atendimento. Formato internacional, só dígitos. */
+  whatsapp: "5518936302984",
+  whatsappLabel: "(18) 93630-2984",
 
   /** Consultório virtual (plataforma de teleconsulta), botão do menu. Vazio = botão sem link. */
   clinicUrl: "https://clinica.bemvetelemedicina.com.br/",
@@ -28,8 +28,8 @@ export const site = {
 
   /** Redes sociais (rodapé). Link vazio não aparece. */
   social: {
-    /** ⚠️ PENDENTE: redes sociais da BemVê. */
-    instagram: "",
+    /** @soubemve */
+    instagram: "https://www.instagram.com/soubemve/",
     facebook: "",
     linkedin: "",
   },
@@ -39,8 +39,7 @@ export const site = {
     /** ⚠️ PENDENTE */
     razaoSocial: "",
     projeto: "",
-    /** ⚠️ PENDENTE */
-    cnpj: "",
+    cnpj: "62.798.539/0001-95",
     /** ⚠️ PENDENTE: médico responsável técnico (nome e CRM). */
     responsavelTecnico: "",
   },
