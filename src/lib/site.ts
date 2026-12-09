@@ -120,7 +120,7 @@ export const localPharmacies: { city: string; stores: { name: string; address: s
 /**
  * Medicina online + Farmácia + PBM. Cada tipo de plano tem 3 níveis de crédito
  * Preços "a partir de" confirmados pelo material da BemVê: Individual 39,90 · Casal 59,90 · Familiar 79,90.
- * ⚠️ CONFIRMAR os níveis 2 e 3 (estimados em +R$ 10 por nível) e os links de checkout (A01 a A09).
+ * ⚠️ CONFIRMAR os preços dos níveis 2 e 3 (estimados em +R$ 10 por nível).
  * mensal para medicamentos (base: Crédito 01 = R$ 120, 02 = R$ 250, 03 = R$ 400 por pessoa).
  */
 export type PlanTier = {
@@ -151,9 +151,9 @@ export const planGroups: PlanGroup[] = [
     who: "Para o titular",
     coverage: "Consultas ilimitadas para o titular",
     tiers: [
-      { code: "A01", level: 1, price: "39,90", credit: "120,00" },
-      { code: "A02", level: 2, price: "49,90", credit: "250,00" },
-      { code: "A03", level: 3, price: "59,90", credit: "400,00" },
+      { code: "A01", level: 1, price: "39,90", credit: "120,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/235c61b3-7b11-41a7-b2a7-ce7f1eec2725/" },
+      { code: "A02", level: 2, price: "49,90", credit: "250,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/c3c330b3-7e1b-4a3b-8bab-43385968dd93/" },
+      { code: "A03", level: 3, price: "59,90", credit: "400,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/5ca08c03-a14f-4eb3-bb8e-c5569d75666f/" },
     ],
   },
   {
@@ -162,9 +162,9 @@ export const planGroups: PlanGroup[] = [
     who: "Titular + cônjuge",
     coverage: "Consultas ilimitadas para titular + cônjuge",
     tiers: [
-      { code: "A04", level: 1, price: "59,90", credit: "240,00" },
-      { code: "A05", level: 2, price: "69,90", credit: "500,00" },
-      { code: "A06", level: 3, price: "79,90", credit: "800,00" },
+      { code: "A04", level: 1, price: "59,90", credit: "240,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/357cf321-919b-4629-89fc-a10c0a7eea39/" },
+      { code: "A05", level: 2, price: "69,90", credit: "500,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/80b70348-e7d7-46fd-aa58-aab8c59704fd/" },
+      { code: "A06", level: 3, price: "79,90", credit: "800,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/375c6807-e3c5-460e-bea8-dba49f7a697e/" },
     ],
   },
   {
@@ -173,9 +173,10 @@ export const planGroups: PlanGroup[] = [
     who: "Titular + 3 dependentes",
     coverage: "Consultas ilimitadas para titular + 3 dependentes",
     tiers: [
-      { code: "A07", level: 1, price: "79,90", credit: "480,00" },
-      { code: "A08", level: 2, price: "89,90", credit: "1.000,00" },
-      { code: "A09", level: 3, price: "99,90", credit: "1.600,00" },
+      { code: "A07", level: 1, price: "79,90", credit: "480,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/2c32746d-e13c-4de7-aeb8-95bf938c3884/" },
+      /* ⚠️ CONFIRMAR: o link do A08 veio igual ao do A07. */
+      { code: "A08", level: 2, price: "89,90", credit: "1.000,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/2c32746d-e13c-4de7-aeb8-95bf938c3884/" },
+      { code: "A09", level: 3, price: "99,90", credit: "1.600,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/e2aa3252-5e4d-4562-906d-2d76ef8f75d6/" },
     ],
   },
 ];
