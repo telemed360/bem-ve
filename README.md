@@ -49,11 +49,11 @@ Praticamente tudo que muda com frequência está em **um único arquivo**:
 ### ⚠️ Antes de publicar, preencha em `src/lib/site.ts`:
 
 1. `site.whatsapp` / `site.whatsappLabel` — número de atendimento (sem ele, os botões de WhatsApp levam para a seção de planos).
-2. `site.domain` / `site.url` — confirmar o domínio definitivo (hoje: `www.bemve.com.br`).
+2. `site.domain` / `site.url` — confirmar o domínio definitivo (hoje: `www.bemvetelemedicina.com.br`).
 3. `site.email`, `site.address`, `site.social` e `site.legal` (razão social, CNPJ, responsável técnico com CRM).
 4. Preços dos planos — está a tabela padrão (Individual 44,90 / 54,90 / 64,90 · Casal 79,90 / 89,90 / 99,90 · Familiar 119,90 / 139,90 / 159,90). Confirme com a BemVê.
 
-Já configurados: `site.clinicUrl` (`clinica.bemve.com.br`, botão "Consultório virtual") e os nove
+Já configurados: `site.clinicUrl` (`clinica.bemvetelemedicina.com.br`, botão "Consultório virtual") e os nove
 `planGroups[].tiers[].checkoutUrl` (Individual, Casal e Familiar, créditos de 120 a 1.600).
 
 Cada plano abre o `checkoutUrl` quando ele existe; sem `checkoutUrl`, o botão

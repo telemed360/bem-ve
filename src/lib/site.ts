@@ -7,9 +7,9 @@
 export const site = {
   name: "BemVê",
   shortName: "BemVê",
-  /** ⚠️ CONFIRMAR: domínio da landing page (configurado na Vercel). */
-  domain: "www.bemve.com.br",
-  url: "https://www.bemve.com.br",
+  /** Domínio da landing page (configurado na Vercel). */
+  domain: "www.bemvetelemedicina.com.br",
+  url: "https://www.bemvetelemedicina.com.br",
 
   /* Campos vazios ficam escondidos no site até serem preenchidos. */
 
