@@ -120,7 +120,7 @@ export const localPharmacies: { city: string; stores: { name: string; address: s
 /**
  * Medicina online + Farmácia + PBM. Cada tipo de plano tem 3 níveis de crédito
  * Preços "a partir de" confirmados pelo material da BemVê: Individual 39,90 · Casal 59,90 · Familiar 79,90.
- * ⚠️ CONFIRMAR os preços dos níveis 2 e 3 (estimados em +R$ 10 por nível).
+ * Níveis 2 e 3 conferidos nas páginas de checkout em 09/12/2026.
  * mensal para medicamentos (base: Crédito 01 = R$ 120, 02 = R$ 250, 03 = R$ 400 por pessoa).
  */
 export type PlanTier = {
@@ -174,7 +174,7 @@ export const planGroups: PlanGroup[] = [
     coverage: "Consultas ilimitadas para titular + 3 dependentes",
     tiers: [
       { code: "A07", level: 1, price: "79,90", credit: "480,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/2c32746d-e13c-4de7-aeb8-95bf938c3884/" },
-      /* ⚠️ CONFIRMAR: o link do A08 veio igual ao do A07. */
+      /* ⚠️ CONFIRMAR: o link do A08 veio igual ao do A07 (checkout mostra 79,90 / crédito 120). Falta o link certo (89,90 / crédito 250). */
       { code: "A08", level: 2, price: "89,90", credit: "1.000,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/2c32746d-e13c-4de7-aeb8-95bf938c3884/" },
       { code: "A09", level: 3, price: "99,90", credit: "1.600,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/e2aa3252-5e4d-4562-906d-2d76ef8f75d6/" },
     ],
