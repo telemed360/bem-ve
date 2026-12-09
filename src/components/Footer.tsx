@@ -12,17 +12,13 @@ const socials = [
   { label: "Instagram", href: site.social.instagram, Icon: Instagram },
   { label: "Facebook", href: site.social.facebook, Icon: Facebook },
   { label: "LinkedIn", href: site.social.linkedin, Icon: Linkedin },
-].filter((s) => s.href);
+];
 
 const acessos = [
   { label: "Sou paciente", href: "#planos" },
   { label: "Para empresas", href: "#planos" },
-  ...(site.email
-    ? [
-        { label: "Seja parceiro", href: `mailto:${site.email}?subject=Quero%20ser%20parceiro` },
-        { label: "Sou profissional de saúde", href: `mailto:${site.email}?subject=Sou%20profissional%20de%20sa%C3%BAde` },
-      ]
-    : []),
+  { label: "Seja parceiro", href: site.email ? `mailto:${site.email}?subject=Quero%20ser%20parceiro` : undefined },
+  { label: "Sou profissional de saúde", href: site.email ? `mailto:${site.email}?subject=Sou%20profissional%20de%20sa%C3%BAde` : undefined },
 ];
 
 export function Footer() {
@@ -56,7 +52,7 @@ export function Footer() {
                 {socials.map(({ label, href, Icon }) => (
                   <li key={label}>
                     <a
-                      href={href}
+                      href={href || undefined}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`${site.shortName} no ${label}`}
@@ -117,7 +113,6 @@ export function Footer() {
                   <span className="text-brand-100/60">{site.hours.administrativo}</span>
                 </span>
               </li>
-              {site.whatsapp && (
               <li className="flex gap-3">
                 <MessageCircle className="mt-0.5 h-[1.05rem] w-[1.05rem] shrink-0 text-brand-400" aria-hidden />
                 <a
@@ -126,10 +121,9 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-brand-300"
                 >
-                  <span className="font-semibold text-white">WhatsApp:</span> {site.whatsappLabel}
+                  <span className="font-semibold text-white">WhatsApp{site.whatsappLabel ? ":" : ""}</span> {site.whatsappLabel}
                 </a>
               </li>
-              )}
               {site.address && (
               <li className="flex gap-3">
                 <MapPin className="mt-0.5 h-[1.05rem] w-[1.05rem] shrink-0 text-brand-400" aria-hidden />

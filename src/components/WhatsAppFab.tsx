@@ -1,8 +1,7 @@
-import { site, waLink } from "@/lib/site";
+import { waLink } from "@/lib/site";
 
-/** Botão flutuante de WhatsApp, só com o ícone. Aparece quando há número cadastrado. */
+/** Botão flutuante de WhatsApp, só com o ícone. Sem número cadastrado, aparece sem link. */
 export function WhatsAppFab() {
-  if (!site.whatsapp) return null;
   return (
     <a
       href={waLink("Olá! Vim pelo site e quero saber mais sobre os planos da BemVê.")}

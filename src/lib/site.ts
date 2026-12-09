@@ -54,9 +54,12 @@ export const site = {
   },
 } as const;
 
-/** Link do WhatsApp com mensagem pronta. Sem número cadastrado, leva para a seção de planos. */
-export const waLink = (msg: string): string =>
-  site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(msg)}` : "#planos";
+/** Link do WhatsApp com mensagem pronta. Sem número cadastrado, o botão aparece mas fica sem link. */
+export const waLink = (msg: string): string | undefined =>
+  site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(msg)}` : undefined;
+
+/** Link opcional: vazio vira `undefined`, e o botão aparece sem link. */
+export const optLink = (url: string): string | undefined => url || undefined;
 
 /* ------------------------------------------------------------------ NAV */
 export const navLinks = [

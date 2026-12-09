@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X, MessageCircle } from "lucide-react";
 import Logo from "./Logo";
-import { navLinks, site, waLink } from "@/lib/site";
+import { navLinks, optLink, site, waLink } from "@/lib/site";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -46,9 +46,8 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-2.5 whitespace-nowrap xl:flex">
-          {site.clinicUrl && (
           <a
-            href={site.clinicUrl}
+            href={optLink(site.clinicUrl)}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-ghost btn-md !px-4 text-sm 2xl:!px-5 2xl:text-[0.9375rem]"
@@ -56,16 +55,14 @@ export function Header() {
             <MessageCircle className="h-4 w-4" aria-hidden />
             Consultório virtual
           </a>
-          )}
           <a href="#planos" className="btn-primary btn-md !px-4 text-sm 2xl:!px-5 2xl:text-[0.9375rem]">
             Contratar agora
           </a>
         </div>
 
         <div className="flex items-center gap-2 xl:hidden">
-          {site.clinicUrl && (
           <a
-            href={site.clinicUrl}
+            href={optLink(site.clinicUrl)}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-ghost h-11 px-3.5 text-sm"
@@ -73,7 +70,6 @@ export function Header() {
             <MessageCircle className="hidden h-4 w-4 min-[440px]:block" aria-hidden />
             Consultório<span className="hidden sm:inline"> virtual</span>
           </a>
-          )}
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
