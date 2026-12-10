@@ -174,8 +174,7 @@ export const planGroups: PlanGroup[] = [
     coverage: "Consultas ilimitadas para titular + 3 dependentes",
     tiers: [
       { code: "A07", level: 1, price: "79,90", credit: "480,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/2c32746d-e13c-4de7-aeb8-95bf938c3884/" },
-      /* ⚠️ CONFIRMAR: o link do A08 veio igual ao do A07 (checkout mostra 79,90 / crédito 120). Falta o link certo (89,90 / crédito 250). */
-      { code: "A08", level: 2, price: "89,90", credit: "1.000,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/2c32746d-e13c-4de7-aeb8-95bf938c3884/" },
+      { code: "A08", level: 2, price: "89,90", credit: "1.000,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/1bcc4481-69f5-4999-8371-bf0b12890a20/" },
       { code: "A09", level: 3, price: "99,90", credit: "1.600,00", checkoutUrl: "https://clinica.bemvetelemedicina.com.br/checkout/e2aa3252-5e4d-4562-906d-2d76ef8f75d6/" },
     ],
   },
